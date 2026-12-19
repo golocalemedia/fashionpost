@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fashionpost: World Fashion Trends, Live</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath fill='%238c1d4f' d='M6 2h4a3 3 0 0 0 6 0h4a3 3 0 0 0 6 0h4a3 3 0 0 0 6 0h4a3 3 0 0 0 6 0h4a3 3 0 0 0 6 0h2v4a3 3 0 0 0 0 6v4a3 3 0 0 0 0 6v4a3 3 0 0 0 0 6v4a3 3 0 0 0 0 6v4a3 3 0 0 0 0 6v6h-4a3 3 0 0 0-6 0h-4a3 3 0 0 0-6 0h-4a3 3 0 0 0-6 0h-4a3 3 0 0 0-6 0h-4a3 3 0 0 0-6 0H2v-4a3 3 0 0 0 0-6v-4a3 3 0 0 0 0-6v-4a3 3 0 0 0 0-6v-4a3 3 0 0 0 0-6v-4a3 3 0 0 0 0-6V2z'/%3E%3Cpath fill='%23fff' d='M17 17h15v4h-10v6h8v4h-8v12h-5zM35 17h7c5 0 8 3 8 8s-3 8-8 8h-2v10h-5zm5 4v8h2c2 0 3-1.5 3-4s-1-4-3-4z'/%3E%3C/svg%3E">
+<meta name="description" content="Fashionpost: the world's fashion headlines as they trend. Women, men, kids, Gen Z style, celebrity looks, runway shows, haircuts, sneakers and streetwear, beauty, and Indian wedding and desi wear.">
+<!--ADS-HEAD--><!-- Google Ad Manager tags are added here by build.mjs on the live site (network and ad units in feeds.json). Not loaded in the prototype. -->
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500;6..96,700&family=Playfair+Display:wght@600;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#faf8f5,#121214);--card:light-dark(#ffffff,#1b1b1f);--ink:light-dark(#16161a,#ece9e4);--sub:light-dark(#57535b,#b9b4bd);--line:light-dark(#e6e1da,#2e2c33);--soft:light-dark(#f2ede7,#24232a);--acc:light-dark(#8c1d4f,#f4a6c6);--blush:#f4a6c6;--nav:#16161a;--serif:"Playfair Display",Georgia,serif;--didone:"Bodoni Moda","Playfair Display",Didot,Georgia,serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(14px,3vw,28px)}
+/* top strip */
+.strip{border-bottom:1px solid var(--line);font-size:14px;color:var(--sub)}
+.strip .wrap{display:flex;align-items:center;gap:16px;height:44px}
+.strip .tag{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.search{position:relative;width:min(280px,46vw)}
+.search input{width:100%;height:34px;border:1px solid var(--line);border-radius:17px;background:var(--card);color:var(--ink);font:inherit;font-size:15px;padding:0 38px 0 14px}
+.search input:focus{outline:2px solid var(--acc);outline-offset:1px}
+.search kbd{position:absolute;right:10px;top:7px;font:12px "DM Sans";color:var(--sub);border:1px solid var(--line);border-radius:5px;padding:0 6px}
+@media(max-width:700px){.strip .tag{display:none}}
+/* masthead: centred wordmark with the stamp monogram */
+.mast .wrap{display:flex;flex-direction:column;align-items:center;gap:14px;padding-top:22px;padding-bottom:18px}
+.logo{display:flex;align-items:center;gap:14px;line-height:1}
+.stamp{width:clamp(44px,5vw,58px);height:auto;flex:none}
+.word{font-family:var(--didone);font-weight:700;font-size:clamp(34px,6.2vw,64px);letter-spacing:.06em;text-transform:uppercase}
+.word i{font-style:normal;color:var(--acc)}
+.logo small{display:block;margin-top:8px;font:500 12px "DM Sans";letter-spacing:.32em;text-transform:uppercase;color:var(--sub);text-align:center}
+/* black section bar, sticky */
+.nav{position:sticky;top:0;z-index:5;background:var(--nav);color:#fff;box-shadow:0 2px 10px rgb(0 0 0/.18)}
+.nav .wrap{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;justify-content:safe center}
+.nav .wrap::-webkit-scrollbar{display:none}
+.nav a{flex:none;display:flex;align-items:center;height:48px;padding:0 13px;font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase;border-bottom:3px solid transparent}
+.nav a:hover{background:rgb(255 255 255/.1)}
+.nav a[aria-current=page]{border-bottom-color:var(--blush);color:var(--blush)}
+.nav a:focus-visible{outline:2px solid #fff;outline-offset:-4px}
+/* just-in ticker */
+.ticker{border-bottom:1px solid var(--line);font-size:15px;white-space:nowrap;background:var(--card)}
+.ticker .wrap{display:flex;gap:14px;align-items:center;height:40px}
+.ticker b{background:var(--acc);color:light-dark(#fff,#16161a);padding:3px 10px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;flex:none}
+.track{overflow:hidden;flex:1;mask-image:linear-gradient(90deg,#000 90%,transparent)}
+.track div{display:inline-flex;gap:34px;animation:run 90s linear infinite}
+.track a:hover{text-decoration:underline}.track em{font-style:normal;color:var(--sub);margin-left:6px;font-size:13px}
+.ticker:hover .track div{animation-play-state:paused}
+@keyframes run{to{transform:translateX(-50%)}}
+/* IAB ad slots: fixed sizes so the page never jumps when an ad loads */
+.ad-slot{display:flex;flex-direction:column;align-items:center;gap:4px}
+.ad-slot>small{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--sub)}
+.ad-box{width:var(--w);height:var(--h);max-width:100%;border:1px dashed var(--line);border-radius:4px;display:grid;place-items:center;color:var(--sub);font-size:14px;text-align:center;background:repeating-linear-gradient(45deg,transparent 0 12px,var(--soft) 12px 24px)}
+.ad-lb{--w:728px;--h:90px}
+.lb-row{padding:14px 0 4px}
+@media(max-width:760px){.ad-lb{--w:320px;--h:50px}.ad-lb .lg{display:none}}
+@media(min-width:761px){.ad-lb .sm{display:none}}
+.ad-mrec{--w:300px;--h:250px}
+.ad-box.live{border:0;background:none;display:block}
+.ad-px{--w:1px;--h:1px;position:absolute;left:0;top:0;border:0;background:none;overflow:hidden}
+/* pictures: a soft drawn tile shows if a photo is missing */
+.pic{position:relative;overflow:hidden;background:radial-gradient(circle at 75% 25%,hsl(var(--h) 55% 80%/.55),transparent 45%),linear-gradient(135deg,hsl(var(--h) 30% 30%),hsl(calc(var(--h) + 20) 35% 14%));aspect-ratio:4/5}
+.pic svg{position:absolute;inset:0;margin:auto;width:34%;height:auto;max-height:60%;color:rgb(255 255 255/.4);fill:none;stroke:currentColor;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
+.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+a:hover>.pic img,.tile:hover .pic img{transform:scale(1.03)}
+.pic img.face{object-position:50% 18%}
+.pic .cr{position:absolute;left:0;right:0;top:0;z-index:2;padding:2px 6px;font-size:10px;line-height:1.3;color:#fff;background:rgb(0 0 0/.55);text-align:right;overflow-wrap:anywhere}
+/* kicker label */
+.k{font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--acc)}
+.meta{font-size:14px;color:var(--sub)}
+.new{background:var(--blush);color:#16161a;border-radius:3px;padding:0 6px;font-weight:700;font-size:11px;margin-left:8px;letter-spacing:.08em}
+mark{background:var(--blush);color:#16161a;border-radius:2px;padding:0 2px}
+/* hero: slideshow plus top stories */
+.hero{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:24px;margin:18px 0 8px}
+@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr)}}
+.hero:has(>:only-child){grid-template-columns:minmax(0,1fr)}
+.car{position:relative;overflow:hidden;background:#000;color:#fff;touch-action:pan-y}
+.car-track{display:flex;transition:transform .6s ease}
+.slide{flex:0 0 100%;position:relative}
+.slide .pic{aspect-ratio:16/10}
+@media(max-width:600px){.slide .pic{aspect-ratio:4/5}}
+.cap{position:absolute;left:0;right:0;bottom:0;padding:clamp(16px,3vw,34px);padding-bottom:clamp(44px,5vw,56px);background:linear-gradient(transparent,rgb(0 0 0/.5) 25%,rgb(0 0 0/.86))}
+.cap .k{color:#16161a;background:var(--blush);padding:4px 9px;display:inline-block}
+.cap h2{margin:12px 0 8px;font-family:var(--serif);font-size:clamp(23px,3.4vw,38px);line-height:1.14;font-weight:700}
+.cap h2 a:hover{text-decoration:underline}
+.cap .meta{color:#e8e8e8}
+.car-btn{position:absolute;top:calc(50% - 40px);width:44px;height:44px;border-radius:22px;border:0;background:rgb(0 0 0/.5);color:#fff;font-size:22px;cursor:pointer;display:grid;place-items:center}
+.car-btn:hover{background:rgb(0 0 0/.8)}
+.car-btn.prev{left:12px}.car-btn.next{right:12px}
+.car-ctl{position:absolute;right:16px;bottom:16px;display:flex;align-items:center;gap:6px}
+.dot{width:10px;height:10px;border-radius:5px;border:0;padding:0;background:rgb(255 255 255/.5);cursor:pointer;transition:width .2s}
+.dot[aria-current=true]{width:26px;background:#fff}
+.pause{margin-left:8px;height:26px;padding:0 10px;border-radius:13px;border:1px solid rgb(255 255 255/.6);background:transparent;color:#fff;font-size:12px;font-weight:700;cursor:pointer}
+.car button:focus-visible{outline:2px solid var(--blush);outline-offset:2px}
+.tops{display:flex;flex-direction:column;border-top:3px solid var(--ink);padding-top:4px}
+.tops h3,.box h3{font:700 12px "DM Sans";letter-spacing:.18em;text-transform:uppercase;margin:12px 0 4px}
+.mini{display:grid;grid-template-columns:92px minmax(0,1fr);gap:14px;padding:12px 0;border-top:1px solid var(--line);align-items:start}
+.mini:first-of-type{border-top:0}
+.mini .pic{aspect-ratio:1}
+.mini h4{margin:4px 0 0;font-family:var(--serif);font-size:16px;line-height:1.3;font-weight:600}
+.mini h4 a:hover,.tile h3 a:hover,.blk li a:hover,.just a:hover{color:var(--acc)}
+/* body: stories plus sidebar */
+.body{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:36px;padding:8px 0 48px}
+@media(max-width:900px){.body{grid-template-columns:minmax(0,1fr)}}
+.sec{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:30px 0 14px;border-bottom:1px solid var(--ink);padding-bottom:8px}
+.sec h2{margin:0;font-family:var(--serif);font-size:clamp(22px,2.6vw,28px);font-weight:700}
+.sec span,.sec a{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--sub)}.sec a:hover{color:var(--ink)}
+.intro{font-size:15px;color:var(--sub);margin:10px 0 0}
+/* story tiles */
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 22px}
+@media(max-width:1100px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.tiles{grid-template-columns:minmax(0,1fr)}.tile .pic{aspect-ratio:16/10}}
+.tile{display:flex;flex-direction:column;gap:8px;animation:in .25s ease both}
+@keyframes in{from{opacity:0;transform:translateY(4px)}}
+.tile h3{margin:2px 0 0;font-family:var(--serif);font-size:clamp(17px,1.6vw,19px);line-height:1.3;font-weight:600}
+a.read{color:var(--sub)!important}
+.spons{grid-column:1/-1;background:var(--soft);padding:18px;border-left:3px solid var(--acc)}
+.spons h3{font-family:var(--serif);font-size:18px;margin:0 0 4px;font-weight:600}.spons p{margin:0;font-size:14px;color:var(--sub)}
+.more-btn{margin:22px 0 0;height:46px;padding:0 24px;border-radius:23px;border:1px solid var(--ink);background:transparent;color:var(--ink);font-weight:700;font-size:13px;letter-spacing:.1em;text-transform:uppercase;cursor:pointer}
+.more-btn:hover{background:var(--ink);color:var(--bg)}
+.empty{padding:40px 0;color:var(--sub);text-align:center}
+/* section blocks on the home page */
+.blocks{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:26px 22px}
+.blk{display:flex;flex-direction:column;border-top:3px solid var(--ink);padding-top:10px}
+.blk>h3{margin:0 0 10px;font:700 13px "DM Sans";letter-spacing:.16em;text-transform:uppercase;display:flex;justify-content:space-between;gap:8px}
+.blk>h3 a:hover{color:var(--acc)}
+.blk .lead-a .pic{aspect-ratio:16/11}
+.blk .lead-a strong{display:block;margin:10px 0 2px;font-family:var(--serif);font-size:17px;line-height:1.3;font-weight:600}
+.blk ul{list-style:none;margin:6px 0 0;padding:0}
+.blk li{padding:9px 0;border-top:1px solid var(--line);font-size:15px;line-height:1.4;font-weight:500}
+.blk .more{margin-top:auto;padding:10px 0 0;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--acc)}
+/* sidebar */
+aside{display:flex;flex-direction:column;gap:24px;padding-top:30px}
+.box{background:var(--card);border:1px solid var(--line);padding:18px}
+.box p{font-size:14px;color:var(--sub);margin:0 0 12px}
+.btn{display:flex;align-items:center;justify-content:center;width:100%;height:46px;border:0;background:var(--ink);color:var(--bg);font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase;cursor:pointer}
+.btn:hover{background:var(--acc);color:light-dark(#fff,#16161a)}
+.btn:focus-visible,.more-btn:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.just ol{list-style:none;margin:0;padding:0;counter-reset:m}
+.just li{display:grid;grid-template-columns:30px minmax(0,1fr);gap:8px;padding:10px 0;border-top:1px solid var(--line);counter-increment:m}
+.just li:first-child{border-top:0}
+.just li::before{content:counter(m);font-family:var(--didone);font-size:22px;font-weight:700;color:var(--acc);line-height:1.1}
+.just a{font-family:var(--serif);font-weight:600;font-size:15px;line-height:1.35}
+.just span{display:block;font-size:13px;color:var(--sub);margin-top:2px}
+.sticky{position:sticky;top:64px}
+@media(max-width:900px){.sticky{position:static}}
+.note{font-size:14px;color:var(--sub);margin:4px 0 0}
+footer{background:#16161a;color:#cfcbd2;padding:34px 0 48px;font-size:14px}
+footer .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:24px}
+footer h4{color:#fff;margin:0 0 8px;font:700 12px "DM Sans";letter-spacing:.18em;text-transform:uppercase}
+footer .fword{font-family:var(--didone);font-size:26px;letter-spacing:.06em;color:#fff;text-transform:uppercase;font-weight:700}
+footer .fword i{font-style:normal;color:var(--blush)}
+footer a{display:block;padding:3px 0}footer a:hover{color:#fff;text-decoration:underline}
+footer .note{color:#cfcbd2;margin-top:24px}
+.top-btn{position:fixed;right:18px;bottom:18px;width:48px;height:48px;border-radius:24px;border:0;background:var(--ink);color:var(--bg);font-size:20px;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .2s;z-index:6}
+.top-btn.on{opacity:1;pointer-events:auto}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="strip"><div class="wrap"><span id="today"></span><span class="tag">· The world's fashion headlines, as they trend</span><label class="search"><span hidden>Search fashion news</span><input id="q" type="search" placeholder="Search fashion news" autocomplete="off"><kbd>/</kbd></label></div></div>
+<header class="mast"><div class="wrap">
+ <a class="logo" href="#all" aria-label="Fashionpost home">
+  <svg class="stamp" viewBox="0 0 64 64" aria-hidden="true"><path fill="#8c1d4f" d="M6 2h4a3 3 0 0 0 6 0h4a3 3 0 0 0 6 0h4a3 3 0 0 0 6 0h4a3 3 0 0 0 6 0h4a3 3 0 0 0 6 0h2v4a3 3 0 0 0 0 6v4a3 3 0 0 0 0 6v4a3 3 0 0 0 0 6v4a3 3 0 0 0 0 6v4a3 3 0 0 0 0 6v6h-4a3 3 0 0 0-6 0h-4a3 3 0 0 0-6 0h-4a3 3 0 0 0-6 0h-4a3 3 0 0 0-6 0h-4a3 3 0 0 0-6 0H2v-4a3 3 0 0 0 0-6v-4a3 3 0 0 0 0-6v-4a3 3 0 0 0 0-6v-4a3 3 0 0 0 0-6v-4a3 3 0 0 0 0-6V2z"/><rect x="9" y="9" width="46" height="46" fill="none" stroke="#f4a6c6" stroke-width="1"/><path fill="#fff" d="M17 17h15v4h-10v6h8v4h-8v12h-5zM35 17h7c5 0 8 3 8 8s-3 8-8 8h-2v10h-5zm5 4v8h2c2 0 3-1.5 3-4s-1-4-3-4z"/></svg>
+  <div><span class="word">Fashion<i>post</i></span><small>World fashion, as it trends</small></div>
+ </a>
+</div></header>
+<nav class="nav" aria-label="Sections"><div class="wrap" id="nav"></div></nav>
+<div class="ticker"><div class="wrap"><b>Just in</b><div class="track"><div id="tick"></div></div></div></div>
+<!-- IAB leaderboard: 728x90 on desktop and tablet, 320x50 mobile banner on phones -->
+<div class="wrap lb-row"><div class="ad-slot" data-ad="leaderboard" data-sizes="728x90|320x50"><small>Advertisement</small><div class="ad-box ad-lb" id="ad-leaderboard"><span class="lg">Leaderboard · 728 × 90</span><span class="sm">Mobile banner · 320 × 50</span></div></div></div>
+
+<div class="wrap">
+ <section class="hero" id="hero" aria-label="Top stories"></section>
+ <div class="body">
+  <main id="feed" aria-live="polite"></main>
+  <aside>
+   <!-- IAB MREC 1 of 2: 300x250 -->
+   <div class="ad-slot" data-ad="mrec-1" data-sizes="300x250"><small>Advertisement</small><div class="ad-box ad-mrec" id="ad-mrec-1">MREC · 300 × 250</div></div>
+   <div class="box just"><h3>Just in</h3><ol id="just"></ol><p class="note" id="snap"></p></div>
+   <div class="box">
+    <h3>Advertise on Fashionpost</h3>
+    <p>Put your label, store or beauty brand in front of readers who follow fashion every day. Banner and partnership spots are open.</p>
+    <a class="btn" href="/contact.html">Advertise with us</a>
+   </div>
+   <!-- IAB MREC 2 of 2: 300x250, stays in view on desktop -->
+   <div class="ad-slot sticky" data-ad="mrec-2" data-sizes="300x250"><small>Advertisement</small><div class="ad-box ad-mrec" id="ad-mrec-2">MREC · 300 × 250</div></div>
+  </aside>
+ </div>
+</div>
+
+<footer>
+ <div class="wrap cols">
+  <div><div class="fword">Fashion<i>post</i></div><p>The world's fashion headlines, as they trend. Every headline links to the publisher that reported it.</p></div>
+  <div><h4>Sections</h4><div id="flinks"></div></div>
+  <div><h4>About</h4><a href="#about">About</a><a href="#about">Advertise with us</a><a href="#about">Grievances</a><a href="#about">Privacy</a></div>
+ </div>
+ <div class="wrap"><p class="note" id="about">Fashionpost is published by Golocale Media AI LLP. This is a prototype. Headlines are real and link to their publishers. Pictures are representative stock photos from Unsplash; on the live site, a headline that names a well-known adult public figure can show a credited free-licence photo from Wikimedia Commons. The ad slots and sponsor slot are samples.</p></div>
+</footer>
+<button class="top-btn" id="up" aria-label="Back to top">↑</button>
+
+<script>
+/*DATA*/
+{
+const CATS={all:"Home",trending:"Trending",women:"Women",men:"Men",kids:"Kids",genz:"Gen Z",celebs:"Celeb style",runway:"Runway",hair:"Hair",street:"Sneakers & street",desi:"Desi & wedding",beauty:"Beauty"};
+const INTRO={trending:"The looks, pieces and colours the fashion world is talking about right now.",women:"Womenswear news, outfit ideas and what's new in stores.",men:"Menswear, tailoring, grooming and the pieces men are buying.",kids:"Childrenswear, kids' fashion shoots and new labels for little ones.",genz:"What Gen Z is wearing, from TikTok trends to campus style.",celebs:"Red carpet looks and star style from Hollywood to Bollywood.",runway:"Fashion weeks, couture shows and new collections.",hair:"Haircuts and hairstyles for women and men, and the trends behind them.",street:"Sneaker drops, collabs and streetwear culture.",desi:"Saree, lehenga, sherwani and wedding-season style from India.",beauty:"Makeup, skin, nails and fragrance trends."};
+const HUE={trending:340,women:330,men:215,kids:45,genz:285,celebs:20,runway:350,hair:30,street:200,desi:15,beauty:345};
+const ICON={
+ trending:'<path d="M3 17l6-6 4 4 8-8M15 7h6v6"/>',
+ women:'<path d="M9 3h6l-1 4 4 14H6l4-14z"/><path d="M10 7h4"/>',
+ men:'<path d="M8 3l4 3 4-3 4 4-3 3v11H7V10L4 7z"/><path d="M12 6v15M11 9l1 3 1-3"/>',
+ kids:'<path d="M7 4l5 2 5-2 4 4-3 3v9H6v-9L3 8z"/><circle cx="12" cy="13" r="2"/>',
+ genz:'<path d="M12 3v5M12 16v5M3 12h5M16 12h5M6.3 6.3l2.8 2.8M14.9 14.9l2.8 2.8M6.3 17.7l2.8-2.8M14.9 9.1l2.8-2.8"/>',
+ celebs:'<path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/>',
+ runway:'<path d="M4 17c3 0 5-1 7-4l2-4c1-2 3-3 5-3v3c-1 0-2 1-2.5 2L14 15c-1 2-1 3-1 5H4z"/><path d="M18 9v11"/>',
+ hair:'<circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.5 7.5 20 18M8.5 16.5 20 6"/>',
+ street:'<path d="M3 15l2-6 4 1 3 3 7 1c1.5.2 2 1 2 2v2H3z"/><path d="M3 17h18M9 10l1 3M12 13l1-2"/>',
+ desi:'<path d="M12 3c3 4 6 6 6 10a6 6 0 0 1-12 0c0-4 3-6 6-10z"/><path d="M12 9c1.5 2 3 3 3 5a3 3 0 0 1-6 0c0-2 1.5-3 3-5z"/>',
+ beauty:'<path d="M10 21h4V11h-4zM10 11V7l4-3v7"/><path d="M8 21h8"/>'
+};
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const store=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},put=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+const read=new Set(store('fashionpost-read',[]));
+let cat=location.hash.slice(1) in CATS?location.hash.slice(1):'all',q='',showAll=false;
+const NOW=Date.now();
+const ago=d=>{if(!d)return '';const m=Math.max(1,Math.round((NOW-new Date(d))/6e4));return m<60?m+' min ago':m<1440?Math.round(m/60)+'h ago':Math.round(m/1440)+'d ago'};
+const heads=ST.map(([c,t,s,u,img,cr,also,d],j)=>({key:'h'+j,c,t,s,u,img,cr,also:also?also.split(','):[],d})).sort((a,b)=>(b.d?new Date(b.d):0)-(a.d?new Date(a.d):0));
+const hi=t=>{const e=esc(t);if(!q)return e;const r=new RegExp('('+q.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','gi');return e.replace(r,'<mark>$1</mark>')};
+const A=(u,cls,inner,extra='')=>`<a class="${read.has(u)?'read ':''}${cls}" href="${esc(u)}" target="_blank" rel="noopener" data-u="${esc(u)}"${extra}>${inner}</a>`;
+const pic=s=>`<div class="pic" style="--h:${HUE[s.c]}"><svg viewBox="0 0 24 24" aria-hidden="true">${ICON[s.c]}</svg>${s.img?`<img src="${esc(s.img)}" alt="" loading="lazy"${s.cr?' class="face"':''}>`+(s.cr?`<span class="cr">${esc(s.cr)}</span>`:''):''}</div>`;
+const picLink=s=>A(s.u,'',pic(s),' tabindex="-1" aria-hidden="true"');
+const fresh=s=>s.d&&NOW-new Date(s.d)<6*36e5;
+const kick=(s,k)=>`<span class="k">${CATS[k&&k!=='all'&&k!==s.c&&s.also.includes(k)?k:s.c]}</span>${fresh(s)?'<span class="new">NEW</span>':''}`;
+const meta=s=>esc(s.s)+(s.d?' · '+ago(s.d):'');
+const match=s=>!q||[s.t,s.s,CATS[s.c]].join(' ').toLowerCase().includes(q.toLowerCase());
+const inCat=k=>heads.filter(s=>s.c===k||s.also.includes(k));
+const withImg=l=>[...l.filter(s=>s.img),...l.filter(s=>!s.img)];
+
+function tile(s,k){return `<article class="tile">${picLink(s)}<div>${kick(s,k)}<h3>${A(s.u,'',hi(s.t))}</h3><div class="meta">${meta(s)}</div></div></article>`}
+const spons=`<div class="spons"><h3>Your label's story sits here, among the looks the world is reading about</h3><p>Sponsored · sample native ad slot</p></div>`;
+function tiles(list,k){return `<div class="tiles">${list.map((s,i)=>tile(s,k)+(i===5?spons:'')).join('')}</div>`}
+function slides(list,k){const n=list.length;return `<div class="car" id="car" role="region" aria-roledescription="carousel" aria-label="Top stories slideshow"><div class="car-track" id="ctrack">${list.map((s,i)=>`<div class="slide" role="group" aria-roledescription="slide" aria-label="${i+1} of ${n}">${picLink(s)}<div class="cap">${kick(s,k)}<h2>${A(s.u,'',hi(s.t))}</h2><div class="meta">${meta(s)}</div></div></div>`).join('')}</div>${n>1?`<button class="car-btn prev" id="prev" aria-label="Previous story">‹</button><button class="car-btn next" id="next" aria-label="Next story">›</button><div class="car-ctl">${list.map((s,i)=>`<button class="dot" data-i="${i}" aria-label="Show story ${i+1}"></button>`).join('')}<button class="pause" id="pause" aria-label="Pause slideshow">Pause</button></div>`:''}</div>`}
+function topsBox(list,k){
+ if(list.length)return `<div class="tops"><h3>${k==='all'?'Top stories':'More in '+CATS[k]}</h3>${list.map(s=>`<div class="mini">${picLink(s)}<div>${kick(s,k)}<h4>${A(s.u,'',hi(s.t))}</h4></div></div>`).join('')}</div>`;
+ return k==='all'?'':`<div class="tops"><h3>${CATS[k]}</h3><p class="intro">${INTRO[k]}</p></div>`;
+}
+// home: one slide per section where possible, so the top of the page shows the range
+function home(){
+ const picks=[],used=new Set();
+ for(const k of Object.keys(HUE)){const s=heads.find(x=>x.c===k&&x.img&&!used.has(x.key));if(s&&picks.length<9){picks.push(s);used.add(s.key)}}
+ const sl=picks.slice(0,5),tp=picks.slice(5,9),rest=heads.filter(s=>!used.has(s.key)),lim=showAll?rest.length:9;
+ let html=`<div class="sec"><h2>Latest</h2><span>${heads.length} headlines</span></div>`+tiles(rest.slice(0,lim),'all');
+ if(rest.length>lim)html+=`<button class="more-btn" id="more">Show ${rest.length-lim} more</button>`;
+ const blocks=Object.keys(HUE).map(k=>{const l=withImg(inCat(k));if(!l.length)return '';const L=l[0];
+  return `<div class="blk"><h3><a href="#${k}">${CATS[k]}</a></h3>${A(L.u,'lead-a',pic(L)+`<strong>${hi(L.t)}</strong><span class="meta">${meta(L)}</span>`)}<ul>${l.slice(1,4).map(s=>`<li>${A(s.u,'',hi(s.t))}</li>`).join('')}</ul><a class="more" href="#${k}">More ${CATS[k]} →</a></div>`}).join('');
+ html+=`<div class="sec"><h2>By section</h2><span>${Object.keys(HUE).length} sections</span></div><div class="blocks">${blocks}</div>`;
+ return [slides(sl,'all')+topsBox(tp,'all'),html];
+}
+function section(k){
+ const l=inCat(k),w=withImg(l),n=l.length,big=n>=9,ns=big?5:Math.min(3,n),sl=w.slice(0,ns),tp=big?w.slice(ns,ns+4):[],shown=new Set([...sl,...tp].map(s=>s.key)),rest=l.filter(s=>!shown.has(s.key));
+ let html=`<div class="sec"><h2>${CATS[k]}</h2><span>${n} stories</span></div>${big?`<p class="intro">${INTRO[k]}</p>`:''}`;
+ html+=rest.length?tiles(rest,k):`<p class="intro">That's everything in ${CATS[k]} right now. The live site adds new headlines every 15 minutes.</p>`;
+ return [n?slides(sl,k)+topsBox(tp,k):topsBox([],k),html];
+}
+function results(){
+ const l=heads.filter(match);
+ return `<div class="sec"><h2>Results for “${esc(q)}”</h2><span>${l.length}</span></div>`+(l.length?tiles(l,'all'):'<p class="empty">Nothing matches that search yet.</p>');
+}
+// slideshow
+let idx=0,timer=null,paused=matchMedia('(prefers-reduced-motion: reduce)').matches,hold=false;
+function show(i){const s=$$('.slide');if(!s.length)return;idx=(i+s.length)%s.length;$('#ctrack').style.transform=`translateX(-${idx*100}%)`;s.forEach((el,j)=>{if(j===idx){el.removeAttribute('inert');el.removeAttribute('aria-hidden')}else{el.setAttribute('inert','');el.setAttribute('aria-hidden','true')}});$$('.dot').forEach((d,j)=>d.setAttribute('aria-current',j===idx))}
+function tick(){clearInterval(timer);timer=setInterval(()=>{if(!paused&&!hold&&!document.hidden)show(idx+1)},6000)}
+function setPause(p){paused=p;const b=$('#pause');if(b){b.textContent=p?'Play':'Pause';b.setAttribute('aria-label',p?'Play slideshow':'Pause slideshow')}}
+function initCar(){const c=$('#car');idx=0;show(0);if(!c||$$('.slide').length<2){clearInterval(timer);return}
+ $('#prev').onclick=()=>{show(idx-1);tick()};$('#next').onclick=()=>{show(idx+1);tick()};
+ $$('.dot').forEach(d=>d.onclick=()=>{show(+d.dataset.i);tick()});$('#pause').onclick=()=>setPause(!paused);setPause(paused);
+ c.addEventListener('mouseenter',()=>hold=true);c.addEventListener('mouseleave',()=>hold=false);
+ c.addEventListener('focusin',()=>hold=true);c.addEventListener('focusout',()=>hold=false);
+ c.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')show(idx-1);if(e.key==='ArrowRight')show(idx+1)});
+ let x0=null;c.addEventListener('pointerdown',e=>x0=e.clientX);c.addEventListener('pointerup',e=>{if(x0!==null&&Math.abs(e.clientX-x0)>40){show(idx+(e.clientX<x0?1:-1));tick()}x0=null});
+ tick()}
+function render(){
+ $('#nav').innerHTML=Object.keys(CATS).map(k=>`<a href="#${k}"${k===cat&&!q?' aria-current="page"':''}>${CATS[k]}</a>`).join('');
+ const [h,f]=q?['',results()]:cat==='all'?home():section(cat);
+ $('#hero').innerHTML=h;$('#hero').style.display=h?'':'none';$('#feed').innerHTML=f;
+ const m=$('#more');if(m)m.onclick=()=>{showAll=true;render()};
+ initCar();
+}
+$('#today').textContent=new Date().toLocaleDateString('en-IN',{weekday:'long',day:'numeric',month:'long',year:'numeric',timeZone:'Asia/Kolkata'});
+$('#snap').textContent=`Updated ${SNAP}.`;
+const latest=heads.filter(s=>s.d).slice(0,10);
+$('#tick').innerHTML=(s=>s+s)(latest.map(s=>A(s.u,'',esc(s.t)+`<em>${esc(s.s)}</em>`)).join(''));
+$('#just').innerHTML=latest.map(s=>`<li><div>${A(s.u,'',esc(s.t))}<span>${esc(s.s)} · ${ago(s.d)}</span></div></li>`).join('');
+$('#flinks').innerHTML=Object.keys(HUE).map(k=>`<a href="#${k}">${CATS[k]}</a>`).join('');
+const go=k=>{cat=k;showAll=false;if(q){q='';$('#q').value=''}render();window.scrollTo({top:0})};
+document.addEventListener('click',e=>{const a=e.target.closest('a[data-u]');if(a){const u=a.dataset.u;read.add(u);put('fashionpost-read',[...read].slice(-500));setTimeout(()=>$$('a[data-u]').forEach(x=>{if(x.dataset.u===u)x.classList.add('read')}),300)}});
+document.addEventListener('error',e=>{if(e.target.tagName==='IMG'){const c=e.target.nextElementSibling;if(c&&c.classList.contains('cr'))c.remove();e.target.remove()}},true);
+addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(h in CATS)go(h)});
+let tm;$('#q').addEventListener('input',e=>{clearTimeout(tm);tm=setTimeout(()=>{q=e.target.value.trim();render()},150)});
+addEventListener('keydown',e=>{if(e.key==='/'&&document.activeElement.tagName!=='INPUT'){e.preventDefault();$('#q').focus()}if(e.key==='Escape'&&document.activeElement.id==='q'){$('#q').value='';q='';render();$('#q').blur()}});
+const up=$('#up');addEventListener('scroll',()=>up.classList.toggle('on',scrollY>700),{passive:true});up.addEventListener('click',()=>window.scrollTo({top:0}));
+render();
+}
+</script>
+<!-- 1x1 Google Publisher Tag that Ad Manager asks for before it reviews the site -->
+<div class="ad-box ad-px" id="ad-1x1" aria-hidden="true"></div>
+<!--ADS-BODY-->
+</body>
+</html>

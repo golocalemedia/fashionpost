@@ -1,0 +1,908 @@
+{
+ "site": {
+  "name": "Fashionpost",
+  "tagline": "World fashion, as it trends: clothing, hair, celeb style, runway and street style for women, men and kids.",
+  "url": "https://www.fashionpost.in",
+  "publisher": "Golocale Media AI LLP",
+  "contactEmail": "connect@fashionpost.in",
+  "grievanceOfficer": "",
+  "city": "Mumbai, India"
+ },
+ "perCategory": 14,
+ "showImages": false,
+ "feeds": [
+  {
+   "cat": "trending",
+   "source": "Vogue",
+   "url": "https://www.vogue.com/feed/rss"
+  },
+  {
+   "cat": "women",
+   "source": "Who What Wear",
+   "url": "https://www.whowhatwear.com/feeds.xml"
+  },
+  {
+   "cat": "women",
+   "source": "Marie Claire UK",
+   "url": "https://www.marieclaire.co.uk/feeds/tag/fashion"
+  },
+  {
+   "cat": "women",
+   "source": "Coveteur",
+   "url": "https://coveteur.com/fashion/feed"
+  },
+  {
+   "cat": "women",
+   "source": "ELLE",
+   "url": "https://www.elle.com/rss/fashion.xml"
+  },
+  {
+   "cat": "women",
+   "source": "Harper's Bazaar",
+   "url": "https://www.harpersbazaar.com/rss/fashion.xml"
+  },
+  {
+   "cat": "men",
+   "source": "Esquire",
+   "url": "https://www.esquire.com/rss/style.xml"
+  },
+  {
+   "cat": "men",
+   "source": "GQ",
+   "url": "https://www.gq.com/feed/rss"
+  },
+  {
+   "cat": "kids",
+   "source": "Junior Style",
+   "url": "https://juniorstyle.net/feed"
+  },
+  {
+   "cat": "genz",
+   "source": "Teen Vogue",
+   "url": "https://www.teenvogue.com/feed/rss"
+  },
+  {
+   "cat": "celebs",
+   "source": "W Magazine",
+   "url": "https://www.wmagazine.com/rss"
+  },
+  {
+   "cat": "celebs",
+   "source": "Red Carpet Fashion Awards",
+   "url": "https://www.redcarpet-fashionawards.com/feed/"
+  },
+  {
+   "cat": "celebs",
+   "source": "Harper's Bazaar",
+   "url": "https://www.harpersbazaar.com/rss/celebrity.xml"
+  },
+  {
+   "cat": "runway",
+   "source": "Fashionista",
+   "url": "https://fashionista.com/.rss/excerpt/"
+  },
+  {
+   "cat": "runway",
+   "source": "Fashion Week Daily",
+   "url": "https://fashionweekdaily.com/feed/"
+  },
+  {
+   "cat": "hair",
+   "source": "FashionBeans",
+   "url": "https://www.fashionbeans.com/category/mens-hairstyles/feed/"
+  },
+  {
+   "cat": "hair",
+   "source": "Hype Hair",
+   "url": "https://hypehair.com/category/hair/feed/"
+  },
+  {
+   "cat": "hair",
+   "source": "Allure",
+   "url": "https://www.allure.com/feed/hair-ideas/styles/rss"
+  },
+  {
+   "cat": "hair",
+   "source": "Men's Hairstyles Today",
+   "url": "https://www.menshairstylestoday.com/feed/"
+  },
+  {
+   "cat": "street",
+   "source": "Hypebeast",
+   "url": "https://hypebeast.com/footwear/feed"
+  },
+  {
+   "cat": "street",
+   "source": "Hypebeast",
+   "url": "https://hypebeast.com/feed"
+  },
+  {
+   "cat": "street",
+   "source": "Highsnobiety",
+   "url": "https://www.highsnobiety.com/feeds/rss"
+  },
+  {
+   "cat": "desi",
+   "source": "Vogue India",
+   "url": "https://www.vogue.in/feed/rss"
+  },
+  {
+   "cat": "desi",
+   "source": "Hindustan Times",
+   "url": "https://www.hindustantimes.com/feeds/rss/lifestyle/rssfeed.xml",
+   "onlyFashion": true
+  },
+  {
+   "cat": "desi",
+   "source": "The Indian Express",
+   "url": "https://indianexpress.com/section/lifestyle/feed",
+   "onlyFashion": true
+  },
+  {
+   "cat": "beauty",
+   "source": "Allure",
+   "url": "https://www.allure.com/feed/rss"
+  },
+  {
+   "cat": "beauty",
+   "source": "ELLE",
+   "url": "https://www.elle.com/rss/beauty.xml"
+  },
+  {
+   "cat": "beauty",
+   "source": "Harper's Bazaar",
+   "url": "https://www.harpersbazaar.com/rss/beauty.xml"
+  }
+ ],
+ "note_routing": "A headline stays in its feed's section. The words under 'alsoIn' also show it in those sections (for example a kids story from Vogue also shows under Kids). The words under 'moveTo' move it there outright.",
+ "moveTo": {
+  "kids": [
+   "kids",
+   "kid's",
+   "kidswear",
+   "childrenswear",
+   "children's wear",
+   "children's fashion",
+   "babywear",
+   "baby clothes",
+   "toddler",
+   "school uniform"
+  ],
+  "hair": [
+   "haircut",
+   "haircuts",
+   "hairstyle",
+   "hairstyles",
+   "hair trend",
+   "hair trends",
+   "buzz cut",
+   "mullet",
+   "pixie cut",
+   "wolf cut",
+   "quiff",
+   "pompadour",
+   "braids"
+  ],
+  "desi": [
+   "saree",
+   "sari",
+   "lehenga",
+   "sherwani",
+   "kurta",
+   "anarkali",
+   "salwar",
+   "dupatta",
+   "bridal lehenga",
+   "sabyasachi",
+   "manish malhotra",
+   "tarun tahiliani",
+   "anamika khanna",
+   "lakme fashion week",
+   "india couture week",
+   "diwali",
+   "navratri",
+   "mehendi",
+   "sangeet"
+  ]
+ },
+ "alsoIn": {
+  "trending": [
+   "trend",
+   "trends",
+   "trending",
+   "2027",
+   "viral",
+   "must-have",
+   "must have",
+   "everyone is wearing",
+   "it bag",
+   "it-bag",
+   "comeback",
+   "is back",
+   "new season"
+  ],
+  "genz": [
+   "gen z",
+   "gen-z",
+   "genz",
+   "tiktok",
+   "y2k",
+   "teen",
+   "students",
+   "college",
+   "influencer",
+   "k-pop",
+   "kpop",
+   "blackpink",
+   "sabrina carpenter",
+   "olivia rodrigo",
+   "charli xcx",
+   "billie eilish",
+   "jenna ortega",
+   "zendaya"
+  ],
+  "runway": [
+   "fashion week",
+   "runway",
+   "catwalk",
+   "couture",
+   "haute couture",
+   "collection",
+   "spring 2027",
+   "fall 2026",
+   "resort 2027",
+   "pre-fall",
+   "show notes",
+   "met gala"
+  ],
+  "street": [
+   "sneaker",
+   "sneakers",
+   "trainers",
+   "streetwear",
+   "street style",
+   "nike",
+   "adidas",
+   "new balance",
+   "asics",
+   "jordan",
+   "yeezy",
+   "supreme"
+  ],
+  "men": [
+   "men's",
+   "menswear",
+   "mens",
+   "groom",
+   "tuxedo",
+   "suit for men"
+  ],
+  "beauty": [
+   "makeup",
+   "lipstick",
+   "skincare",
+   "skin care",
+   "nail",
+   "nails",
+   "manicure",
+   "fragrance",
+   "perfume",
+   "beauty"
+  ],
+  "celebs": [
+   "red carpet",
+   "golden globes",
+   "oscars",
+   "grammys",
+   "cannes",
+   "met gala",
+   "celebrity",
+   "star wore",
+   "wore"
+  ]
+ },
+ "fashionWords": [
+  "fashion",
+  "style",
+  "styled",
+  "outfit",
+  "outfits",
+  "wear",
+  "wore",
+  "dress",
+  "dresses",
+  "saree",
+  "sari",
+  "lehenga",
+  "sherwani",
+  "kurta",
+  "designer",
+  "runway",
+  "collection",
+  "couture",
+  "look",
+  "looks",
+  "trend",
+  "trends",
+  "hair",
+  "haircut",
+  "hairstyle",
+  "makeup",
+  "beauty",
+  "jewellery",
+  "jewelry",
+  "bag",
+  "sneakers",
+  "shoes",
+  "wardrobe",
+  "bridal",
+  "ethnic",
+  "celebrity style",
+  "red carpet"
+ ],
+ "skipWords": [
+  "horoscope",
+  "zodiac",
+  "tarot",
+  "promo code",
+  "coupon",
+  "discount code",
+  "deal of the day",
+  "best deals",
+  "on sale now"
+ ],
+ "adsTxt": [
+  "# Paste the google.com line from Ad Manager (Admin > Ads.txt management > Web ads.txt), e.g. google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0"
+ ],
+ "ads": {
+  "network": "1063105",
+  "units": {
+   "ad-leaderboard": {
+    "unit": "fashionpost_leaderboard",
+    "sizes": [
+     [
+      728,
+      90
+     ],
+     [
+      320,
+      50
+     ]
+    ]
+   },
+   "ad-mrec-1": {
+    "unit": "fashionpost_mrec_1",
+    "sizes": [
+     [
+      300,
+      250
+     ]
+    ]
+   },
+   "ad-mrec-2": {
+    "unit": "fashionpost_mrec_2",
+    "sizes": [
+     [
+      300,
+      250
+     ]
+    ]
+   },
+   "ad-1x1": {
+    "unit": "fashionpost_1x1",
+    "sizes": [
+     [
+      1,
+      1
+     ]
+    ]
+   }
+  }
+ },
+ "stockImages": {
+  "note": "Free photos from Unsplash, used under the Unsplash License (free for commercial use, no credit required). Representative pictures only.",
+  "base": "https://images.unsplash.com/photo-",
+  "params": "?auto=format&fit=crop&w=1000&q=70",
+  "byCategory": {
+   "trending": [
+    "1529139574466-a303027c1d8b",
+    "1764264829693-7418f9bd02a0",
+    "1562151270-c7d22ceb586a",
+    "1603189343302-e603f7add05a"
+   ],
+   "women": [
+    "1601597565151-70c4020dc0e1",
+    "1613909671501-f9678ffc1d33",
+    "1574015974293-817f0ebebb74",
+    "1512068549487-5e79d74c7fc3"
+   ],
+   "men": [
+    "1618886614638-80e3c103d31a",
+    "1776843370483-4f793bc14739",
+    "1490114538077-0a7f8cb49891",
+    "1772678595035-4ff18bac6d93"
+   ],
+   "kids": [
+    "1566454544259-f4b94c3d758c",
+    "1534880786429-7cb3199b7b0f",
+    "1622218286192-95f6a20083c7",
+    "1759313560250-3bb4bc1d10bc"
+   ],
+   "genz": [
+    "1787682912838-4d0edf47cfbe",
+    "1582164256364-b0eccb922bff",
+    "1774413769417-29fde33e368b",
+    "1590330297626-d7aff25a0431"
+   ],
+   "celebs": [
+    "1760893107461-baee57948240",
+    "1784850350614-5e737b4648ca",
+    "1635279474047-ab3cda78bbe8",
+    "1781193711589-e25c70656111"
+   ],
+   "runway": [
+    "1784850126110-ab8d5106d50b",
+    "1543728069-a3f97c5a2f32",
+    "1765815442424-5acf90d01e41",
+    "1762430816003-f3b9e00ea7c4"
+   ],
+   "hair": [
+    "1605497788044-5a32c7078486",
+    "1785456283212-338f5bc44d50",
+    "1614020863825-28a0bb7e3c3c",
+    "1599351431202-1e0f0137899a"
+   ],
+   "street": [
+    "1595950653106-6c9ebd614d3a",
+    "1525966222134-fcfa99b8ae77",
+    "1608231387042-66d1773070a5",
+    "1523398002811-999ca8dec234"
+   ],
+   "desi": [
+    "1727430228383-aa1fb59db8bf",
+    "1617627143750-d86bc21e42bb",
+    "1679006831648-7c9ea12e5807",
+    "1787220272461-2c53528c9349"
+   ],
+   "beauty": [
+    "1596462502278-27bfdc403348",
+    "1512496015851-a90fb38ba796",
+    "1631214499500-2e34edcaccfe",
+    "1594465919760-441fe5908ab0"
+   ]
+  },
+  "byTopic": [
+   {
+    "words": [
+     "sneaker",
+     "sneakers",
+     "trainers",
+     "shoes"
+    ],
+    "ids": [
+     "1595950653106-6c9ebd614d3a",
+     "1525966222134-fcfa99b8ae77",
+     "1608231387042-66d1773070a5"
+    ]
+   },
+   {
+    "words": [
+     "saree",
+     "sari",
+     "lehenga",
+     "bridal",
+     "wedding"
+    ],
+    "ids": [
+     "1727430228383-aa1fb59db8bf",
+     "1617627143750-d86bc21e42bb",
+     "1679006831648-7c9ea12e5807",
+     "1641699862936-be9f49b1c38d"
+    ]
+   },
+   {
+    "words": [
+     "makeup",
+     "lipstick",
+     "nails",
+     "beauty"
+    ],
+    "ids": [
+     "1596462502278-27bfdc403348",
+     "1631214499500-2e34edcaccfe",
+     "1512496015851-a90fb38ba796"
+    ]
+   },
+   {
+    "words": [
+     "haircut",
+     "hairstyle",
+     "hairstyles",
+     "barber",
+     "fade"
+    ],
+    "ids": [
+     "1605497788044-5a32c7078486",
+     "1599351431202-1e0f0137899a",
+     "1580618672591-eb180b1a973f"
+    ]
+   },
+   {
+    "words": [
+     "runway",
+     "catwalk",
+     "couture",
+     "fashion week"
+    ],
+    "ids": [
+     "1784850126110-ab8d5106d50b",
+     "1543728069-a3f97c5a2f32",
+     "1635279474047-ab3cda78bbe8"
+    ]
+   },
+   {
+    "words": [
+     "suit",
+     "suits",
+     "tuxedo",
+     "menswear"
+    ],
+    "ids": [
+     "1618886614638-80e3c103d31a",
+     "1667284152861-36e03571486a",
+     "1772678595035-4ff18bac6d93"
+    ]
+   },
+   {
+    "words": [
+     "gown",
+     "dress",
+     "dresses"
+    ],
+    "ids": [
+     "1760893107461-baee57948240",
+     "1601597565151-70c4020dc0e1",
+     "1562151270-c7d22ceb586a"
+    ]
+   }
+  ]
+ },
+ "peoplePhotos": {
+  "note": "Free-licence photos of these adult public figures from Wikimedia Commons, shown with the photographer and licence. Only exact name matches; add names here as wiki + names. Never add children.",
+  "people": [
+   {
+    "wiki": "Zendaya",
+    "names": [
+     "zendaya"
+    ]
+   },
+   {
+    "wiki": "Rihanna",
+    "names": [
+     "rihanna"
+    ]
+   },
+   {
+    "wiki": "Taylor Swift",
+    "names": [
+     "taylor swift"
+    ]
+   },
+   {
+    "wiki": "Beyoncé",
+    "names": [
+     "beyonce",
+     "beyoncé"
+    ]
+   },
+   {
+    "wiki": "Kim Kardashian",
+    "names": [
+     "kim kardashian"
+    ]
+   },
+   {
+    "wiki": "Kendall Jenner",
+    "names": [
+     "kendall jenner"
+    ]
+   },
+   {
+    "wiki": "Kylie Jenner",
+    "names": [
+     "kylie jenner"
+    ]
+   },
+   {
+    "wiki": "Hailey Bieber",
+    "names": [
+     "hailey bieber"
+    ]
+   },
+   {
+    "wiki": "Bella Hadid",
+    "names": [
+     "bella hadid"
+    ]
+   },
+   {
+    "wiki": "Gigi Hadid",
+    "names": [
+     "gigi hadid"
+    ]
+   },
+   {
+    "wiki": "Selena Gomez",
+    "names": [
+     "selena gomez"
+    ]
+   },
+   {
+    "wiki": "Ariana Grande",
+    "names": [
+     "ariana grande"
+    ]
+   },
+   {
+    "wiki": "Dua Lipa",
+    "names": [
+     "dua lipa"
+    ]
+   },
+   {
+    "wiki": "Sabrina Carpenter",
+    "names": [
+     "sabrina carpenter"
+    ]
+   },
+   {
+    "wiki": "Billie Eilish",
+    "names": [
+     "billie eilish"
+    ]
+   },
+   {
+    "wiki": "Lady Gaga",
+    "names": [
+     "lady gaga"
+    ]
+   },
+   {
+    "wiki": "Jennifer Lopez",
+    "names": [
+     "jennifer lopez"
+    ]
+   },
+   {
+    "wiki": "Blake Lively",
+    "names": [
+     "blake lively"
+    ]
+   },
+   {
+    "wiki": "Margot Robbie",
+    "names": [
+     "margot robbie"
+    ]
+   },
+   {
+    "wiki": "Anya Taylor-Joy",
+    "names": [
+     "anya taylor-joy",
+     "anya taylor joy"
+    ]
+   },
+   {
+    "wiki": "Jenna Ortega",
+    "names": [
+     "jenna ortega"
+    ]
+   },
+   {
+    "wiki": "Sydney Sweeney",
+    "names": [
+     "sydney sweeney"
+    ]
+   },
+   {
+    "wiki": "Nicole Kidman",
+    "names": [
+     "nicole kidman"
+    ]
+   },
+   {
+    "wiki": "Cate Blanchett",
+    "names": [
+     "cate blanchett"
+    ]
+   },
+   {
+    "wiki": "Charli XCX",
+    "names": [
+     "charli xcx"
+    ]
+   },
+   {
+    "wiki": "Doja Cat",
+    "names": [
+     "doja cat"
+    ]
+   },
+   {
+    "wiki": "Victoria Beckham",
+    "names": [
+     "victoria beckham"
+    ]
+   },
+   {
+    "wiki": "David Beckham",
+    "names": [
+     "david beckham"
+    ]
+   },
+   {
+    "wiki": "Harry Styles",
+    "names": [
+     "harry styles"
+    ]
+   },
+   {
+    "wiki": "Timothée Chalamet",
+    "names": [
+     "timothee chalamet",
+     "timothée chalamet"
+    ]
+   },
+   {
+    "wiki": "Pharrell Williams",
+    "names": [
+     "pharrell williams",
+     "pharrell"
+    ]
+   },
+   {
+    "wiki": "A$AP Rocky",
+    "names": [
+     "asap rocky",
+     "a ap rocky"
+    ]
+   },
+   {
+    "wiki": "Bad Bunny",
+    "names": [
+     "bad bunny"
+    ]
+   },
+   {
+    "wiki": "Jacob Elordi",
+    "names": [
+     "jacob elordi"
+    ]
+   },
+   {
+    "wiki": "Pedro Pascal",
+    "names": [
+     "pedro pascal"
+    ]
+   },
+   {
+    "wiki": "Anna Wintour",
+    "names": [
+     "anna wintour"
+    ]
+   },
+   {
+    "wiki": "Lisa (rapper)",
+    "names": [
+     "lisa manobal",
+     "blackpink s lisa",
+     "blackpink lisa"
+    ]
+   },
+   {
+    "wiki": "Catherine, Princess of Wales",
+    "names": [
+     "princess of wales",
+     "kate middleton"
+    ]
+   },
+   {
+    "wiki": "Meghan, Duchess of Sussex",
+    "names": [
+     "meghan markle",
+     "duchess of sussex"
+    ]
+   },
+   {
+    "wiki": "Deepika Padukone",
+    "names": [
+     "deepika padukone"
+    ]
+   },
+   {
+    "wiki": "Alia Bhatt",
+    "names": [
+     "alia bhatt"
+    ]
+   },
+   {
+    "wiki": "Priyanka Chopra",
+    "names": [
+     "priyanka chopra"
+    ]
+   },
+   {
+    "wiki": "Sonam Kapoor",
+    "names": [
+     "sonam kapoor"
+    ]
+   },
+   {
+    "wiki": "Kareena Kapoor",
+    "names": [
+     "kareena kapoor"
+    ]
+   },
+   {
+    "wiki": "Janhvi Kapoor",
+    "names": [
+     "janhvi kapoor"
+    ]
+   },
+   {
+    "wiki": "Katrina Kaif",
+    "names": [
+     "katrina kaif"
+    ]
+   },
+   {
+    "wiki": "Anushka Sharma",
+    "names": [
+     "anushka sharma"
+    ]
+   },
+   {
+    "wiki": "Ananya Panday",
+    "names": [
+     "ananya panday"
+    ]
+   },
+   {
+    "wiki": "Ranveer Singh",
+    "names": [
+     "ranveer singh"
+    ]
+   },
+   {
+    "wiki": "Shah Rukh Khan",
+    "names": [
+     "shah rukh khan"
+    ]
+   },
+   {
+    "wiki": "Diljit Dosanjh",
+    "names": [
+     "diljit dosanjh"
+    ]
+   },
+   {
+    "wiki": "Virat Kohli",
+    "names": [
+     "virat kohli"
+    ]
+   },
+   {
+    "wiki": "Sabyasachi Mukherjee",
+    "names": [
+     "sabyasachi mukherjee"
+    ]
+   },
+   {
+    "wiki": "Manish Malhotra",
+    "names": [
+     "manish malhotra"
+    ]
+   }
+  ]
+ }
+}
